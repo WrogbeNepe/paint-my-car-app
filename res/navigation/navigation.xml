@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navigation" app:startDestination="@id/selectPhotoFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="SelectPhotoFragment" android:name="com.jeepworker.paintmycar.SelectPhotoFragment" android:id="@id/selectPhotoFragment">
+        <action android:id="@id/action_selectPhotoFragment_to_paintMyCarFragment" app:destination="@id/paintMyCarFragment" />
+        <action android:id="@id/action_selectPhotoFragment_to_myCarsFragment" app:destination="@id/myCarsFragment" />
+    </fragment>
+    <fragment android:label="PaintMyCarFragment" android:name="com.jeepworker.paintmycar.PaintMyCarFragment" android:id="@id/paintMyCarFragment">
+        <action android:id="@id/action_paintMyCarFragment_to_selectPhotoFragment" app:destination="@id/selectPhotoFragment" />
+        <action android:id="@id/action_paintMyCarFragment_to_myCarsFragment" app:destination="@id/myCarsFragment" />
+    </fragment>
+    <fragment android:label="MyCarsFragment" android:name="com.jeepworker.paintmycar.MyCarsFragment" android:id="@id/myCarsFragment">
+        <action android:id="@id/action_myCarsFragment_to_paintMyCarFragment" app:destination="@id/paintMyCarFragment" />
+    </fragment>
+</navigation>

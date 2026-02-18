@@ -1,0 +1,19 @@
+# Site settings
+name: PaintMyCar App Documentation
+title: PaintMyCar App
+email: your-email@example.com
+description: "Documentation for PaintMyCar Android application"
+baseurl: "/paint-my-car-app" # the subpath of your site, e.g. /blog
+url: "https://wrogbeNepe.github.io" # the base hostname & protocol for your site
+
+# Build settings
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Exclude from processing
+exclude:
+  - .git
+  - .gitignore
+  - README.md

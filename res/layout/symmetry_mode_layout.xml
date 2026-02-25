@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/tvSymmetryModeLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Symmetry Mode"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupSymmetryMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/rbSymmetryNone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="None" />
+
+        <RadioButton
+            android:id="@+id/rbSymmetryVertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vertical Mirror" />
+
+        <RadioButton
+            android:id="@+id/rbSymmetryHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Horizontal Mirror" />
+
+        <RadioButton
+            android:id="@+id/rbSymmetryBoth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Both Axes" />
+    </RadioGroup>
+
+</LinearLayout>
